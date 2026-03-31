@@ -1,0 +1,2 @@
+Qual é o maior planeta?;Terra;Marte;Júpiter;Vênus;2
+Quem descobriu o Brasil?;Pedro Álvares Cabral;Dom Pedro;Tiradentes;Getúlio Vargas;0
